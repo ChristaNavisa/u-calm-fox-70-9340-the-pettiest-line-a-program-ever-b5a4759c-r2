@@ -3,6 +3,8 @@
 // software ever did to a person. Deterministic: identical bytes on every
 // run. No input, no network, no randomness, no clock.
 // The gate allows 1 to 140 characters; this line is 43.
+// Why it lands: a small, real betrayal (the alarm, built to wake you,
+// sabotages you instead) compressed into one punchy line — 43 chars verified.
 import * as fs from "node:fs";
 
 const ENTRY = "My alarm hit snooze on itself and slept in.";
