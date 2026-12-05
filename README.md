@@ -1,6 +1,8 @@
 # My Alarm Hit Snooze on Itself
 
 [![The Pettiest Line a Program Ever Delivered](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c.svg)](https://make.fun/c/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
+[![Rank](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/ChristaNavisa/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c-r2/rank.svg)](https://make.fun/c/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
+[![Reward](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/ChristaNavisa/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c-r2/reward.svg)](https://make.fun/c/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
 
 Entry for [The Pettiest Line a Program Ever Delivered](https://make.fun/c/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c) on make.fun.
 
